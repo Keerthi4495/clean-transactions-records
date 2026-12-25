@@ -1,0 +1,10 @@
+﻿order_id,date,region,category,quantity,unit_price,unit_cost,returned
+ORD-0018,,West,Home,6,80,53.24,0
+ORD-0137,,South,Electronics,2,250,129.29,0
+ORD-0154,,South,Home,6,900,409.43,0
+ORD-0069,,West,Office,5,80,61.05,0
+ORD-0001,,West,Accessories,6,250,180.38,0
+ORD-0035,,West,Home,5,900,558.07,0
+ORD-0052,,East,Electronics,8,250,151.36,1
+ORD-0103,,North,Accessories,1,80,40.08,0
+ORD-0120,,South,Office,5,900,668.43,0
